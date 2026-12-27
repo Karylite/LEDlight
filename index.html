@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LED Lighting Market Data Center · KARYLITE LEDlight</title>
+<meta name="description" content="Karylite LED lighting market data center — hot-selling SKUs, technical parameters and industry signals collected twice daily from Amazon, eBay, AliExpress, Alibaba.com, 1688 and Temu.">
+<style>
+:root{
+  --bg:#080c11;--bg2:#0d141b;--bg3:#121c25;--line:rgba(255,255,255,.09);
+  --ink:#eaf0f5;--muted:#8d9cab;--accent:#f0a63c;--accent2:#4fb3a9;
+  --ok:#63c98a;--warn:#e2705f;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:"Inter",-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:20;background:rgba(8,12,17,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:26px;height:66px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.14em;font-size:15px}
+.logo i{width:9px;height:9px;background:var(--accent);border-radius:2px;box-shadow:0 0 14px var(--accent)}
+.nav{display:flex;gap:22px;font-size:13.5px;color:#b9c6d2;margin-left:auto}
+.nav a:hover{color:var(--accent)}
+.tools{display:flex;gap:10px;align-items:center}
+.lang{border:1px solid var(--line);background:var(--bg2);color:var(--ink);border-radius:8px;padding:6px 11px;font-size:12.5px;cursor:pointer}
+.btn{display:inline-flex;align-items:center;gap:7px;border-radius:999px;padding:9px 18px;font-size:13px;font-weight:600;border:1px solid var(--line);transition:.2s}
+.btn.p{background:var(--accent);color:#0b1014;border-color:var(--accent)}
+.btn.p:hover{filter:brightness(1.08)}
+.hero{padding:64px 0 26px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;right:-8%;top:-40%;width:640px;height:640px;background:radial-gradient(circle,rgba(240,166,60,.14),transparent 62%);pointer-events:none}
+.eyebrow{font-size:11.5px;letter-spacing:.24em;color:var(--accent);font-weight:700;text-transform:uppercase}
+h1{font-size:clamp(30px,4.6vw,52px);line-height:1.12;letter-spacing:-.02em;margin:14px 0 16px;font-weight:800}
+h1 span{color:var(--accent)}
+.lead{max-width:760px;color:#b6c3cf;font-size:15.5px}
+.kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin:34px 0 8px}
+.kpi{background:linear-gradient(180deg,var(--bg3),var(--bg2));border:1px solid var(--line);border-radius:14px;padding:18px 18px 16px}
+.kpi b{display:block;font-size:30px;font-weight:800;letter-spacing:-.02em}
+.kpi .u{font-size:13px;color:var(--muted);margin-left:4px;font-weight:600}
+.kpi small{display:block;color:var(--muted);font-size:12px;margin-top:6px;letter-spacing:.02em}
+.kpi .delta{color:var(--ok);font-size:11.5px}
+section{padding:38px 0 8px}
+.shead{display:flex;align-items:baseline;gap:12px;margin-bottom:18px;flex-wrap:wrap}
+h2{font-size:21px;letter-spacing:-.01em}
+h2 em{color:var(--accent);font-style:normal}
+.shead p{color:var(--muted);font-size:12.5px}
+.grid2{display:grid;grid-template-columns:1.15fr .85fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:18px 18px 14px}
+.card h3{font-size:13px;letter-spacing:.03em;color:#cfd8e2;font-weight:600;margin-bottom:2px}
+.card .sub{font-size:11.5px;color:var(--muted);margin-bottom:12px}
+.chart{width:100%;height:auto;display:block}
+.bars{display:flex;flex-direction:column;gap:9px;margin-top:6px}
+.brow{display:grid;grid-template-columns:104px 1fr 46px;gap:10px;align-items:center;font-size:12.5px}
+.brow .n{color:#c3ccd6}
+.track{display:block;height:9px;background:rgba(255,255,255,.06);border-radius:999px;overflow:hidden}
+.fill{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--accent),#f6c272)}
+.brow .v{text-align:right;color:#e6edf3;font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;font-size:12.5px}
+th,td{padding:9px 10px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:11.5px;letter-spacing:.03em;white-space:nowrap;background:rgba(255,255,255,.02)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+tr:hover td{background:rgba(255,255,255,.025)}
+.tag{display:inline-block;border-radius:999px;padding:2px 9px;font-size:11px;border:1px solid var(--line);color:#c8d3de;white-space:nowrap}
+.tag.hot{color:#ffd9a8;border-color:rgba(240,166,60,.45);background:rgba(240,166,60,.12)}
+.tag.new{color:#9fe3cd;border-color:rgba(79,179,169,.45);background:rgba(79,179,169,.12)}
+.tag.boom{color:#ffc0b5;border-color:rgba(226,112,95,.45);background:rgba(226,112,95,.12)}
+.scroll{max-height:520px;overflow:auto;border-radius:12px}
+.scroll::-webkit-scrollbar{width:9px;height:9px}
+.scroll::-webkit-scrollbar-thumb{background:rgba(255,255,255,.14);border-radius:9px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:2px 0 14px}
+.chip{border:1px solid var(--line);background:var(--bg3);color:#c2ccd6;border-radius:999px;padding:5px 13px;font-size:12px;cursor:pointer}
+.chip.on{background:var(--accent);color:#0b1014;border-color:var(--accent);font-weight:600}
+.tcards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.tcard{background:linear-gradient(180deg,var(--bg3),var(--bg2));border:1px solid var(--line);border-radius:14px;padding:16px 17px}
+.tcard .t{font-size:14.5px;font-weight:700;margin-bottom:8px}
+.tcard .s{font-size:12.8px;color:#b9c6d2;margin-bottom:9px}
+.tcard .kv{font-size:12.2px;color:#d7e0e8;background:rgba(255,255,255,.035);border-left:2px solid var(--accent);padding:7px 10px;border-radius:0 8px 8px 0;margin-bottom:9px}
+.tcard .act{font-size:11.8px;color:var(--muted)}
+.tcard .foot{display:flex;justify-content:space-between;gap:10px;margin-top:11px;font-size:11px;color:var(--muted)}
+.cta{margin:44px 0 56px;border:1px solid rgba(240,166,60,.32);background:linear-gradient(120deg,rgba(240,166,60,.13),rgba(240,166,60,.03));border-radius:18px;padding:26px 28px;display:flex;gap:22px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.cta h3{font-size:18px;margin-bottom:6px}
+.cta p{color:#b9c6d2;font-size:13px;max-width:660px}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);font-size:12px}
+footer .fl{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+@media(max-width:960px){
+  .kpis{grid-template-columns:repeat(2,1fr)}
+  .kpi:last-child{grid-column:span 2}
+  .grid2,.grid3,.tcards{grid-template-columns:1fr}
+  .nav{display:none}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="https://karylite.github.io/LED/"><i></i>KARYLITE</a>
+    <nav class="nav">
+      <a href="https://karylite.github.io/LED/" data-k="nav_site">Karylite LED site</a>
+      <a href="#overview" data-k="nav_data">Market Data</a>
+      <a href="https://my.feishu.cn/base/Rqx0bT5eEaufTusZaGYcPdNv6zc" target="_blank" rel="noopener" data-k="nav_live">Live platform</a>
+    </nav>
+    <div class="tools">
+      <select class="lang" id="lang" aria-label="Language">
+        <option value="en">EN</option><option value="zh">中文</option>
+      </select>
+      <a class="btn p" id="liveTop" href="#" target="_blank" rel="noopener" data-k="btn_live">Live platform</a>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="hero">
+    <div class="eyebrow" data-k="eyebrow">Karylite · Market Intelligence</div>
+    <h1><span data-k="h1a">LED Lighting</span> <span data-k="h1b" style="color:var(--ink)">Market Data Center</span></h1>
+    <p class="lead" data-k="lead"></p>
+    <div class="kpis" id="kpis"></div>
+  </div>
+
+  <section id="overview">
+    <div class="shead"><h2><em data-k="s1t">01</em> <span data-k="s1">Coverage &amp; scale</span></h2><p id="snapNote"></p></div>
+    <div class="grid2" style="margin-bottom:16px">
+      <div class="card"><h3 data-k="c_plat">Samples by platform</h3><div class="sub" data-k="c_plat_sub">Public bestseller / category listings</div><div class="bars" id="platBars"></div></div>
+      <div class="card"><h3 data-k="c_band">Price band mix (CNY)</h3><div class="sub" data-k="c_band_sub">Records with a listed price</div><div id="bandChart"></div></div>
+    </div>
+    <div class="grid3">
+      <div class="card"><h3 data-k="c_cat">Samples by category</h3><div class="sub" data-k="c_cat_sub">Nine LED product categories</div><div id="catChart"></div></div>
+      <div class="card"><h3 data-k="c_avg">Avg price by category</h3><div class="sub" data-k="c_avg_sub">CNY, converted at collection time</div><div id="avgChart"></div></div>
+      <div class="card"><h3 data-k="c_cum">Cumulative samples by batch</h3><div class="sub" data-k="c_cum_sub">11:30 and 18:00 collection runs</div><div id="cumChart"></div></div>
+    </div>
+  </section>
+
+  <section id="matrix">
+    <div class="shead"><h2><em data-k="s2t">02</em> <span data-k="s2">Category × platform matrix</span></h2><p data-k="s2p">Where each category is sourced from</p></div>
+    <div class="card" style="padding:8px 6px"><div class="scroll" id="matrixBox"></div></div>
+  </section>
+
+  <section id="skus">
+    <div class="shead"><h2><em data-k="s3t">03</em> <span data-k="s3">Hot-selling SKUs, latest batch</span></h2><p id="batchNote"></p></div>
+    <div class="chips" id="chips"></div>
+    <div class="card" style="padding:8px 6px"><div class="scroll" id="prodBox"></div></div>
+  </section>
+
+  <section id="signals">
+    <div class="shead"><h2><em data-k="s4t">04</em> <span data-k="s4">Industry signals &amp; new launches</span></h2><p data-k="s4p">From LEDinside, TrendForce, research houses and brand news</p></div>
+    <div class="tcards" id="trendBox"></div>
+  </section>
+
+  <div class="cta">
+    <div>
+      <h3 data-k="cta_t">This page is a live-data gateway</h3>
+      <p data-k="cta_p">Charts and tables here are a snapshot regenerated from the Feishu Base platform. The Base holds every record, formula fields, filters and the interactive dashboard — it refreshes automatically as each collection batch lands.</p>
+    </div>
+    <a class="btn p" id="liveBtn" href="#" target="_blank" rel="noopener" data-k="btn_live2">Open the live platform →</a>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap fl">
+    <span data-k="f1">Data collected from public bestseller lists, category pages and public reports only. Parameters follow the source page; blank fields mean not published, never estimated.</span>
+    <span data-k="f2">Karylite · Dongguan Karylite Technology Co., Ltd.</span>
+  </div>
+</footer>
+
+<script>
+var D = {"meta": {"total": 112, "trends": 33, "todayProducts": 60, "todayTrends": 10, "plats": 9, "cats": 9, "latest": "2026-12-27 18:00", "snapshot": "2026-12-27 18:34", "base": "https://my.feishu.cn/base/Rqx0bT5eEaufTusZaGYcPdNv6zc"}, "plats": [["1688", 33], ["Alibaba.com", 28], ["Amazon", 22], ["eBay", 9], ["AliExpress", 8], ["Temu", 7], ["Walmart", 3], ["Global Sources", 1], ["品牌官网", 1]], "cats": [["投光灯", 25], ["三防灯", 17], ["太阳能与移动照明", 14], ["工矿灯", 12], ["智能照明", 11], ["灯管/支架灯", 10], ["氛围灯", 10], ["泳池灯", 10], ["防爆灯", 3]], "catPrice": {"灯管/支架灯": 180.27, "工矿灯": 141.31, "投光灯": 162.04, "智能照明": 82.42, "氛围灯": 333.51, "泳池灯": 310.97, "三防灯": 61.1, "太阳能与移动照明": 170.24, "防爆灯": 85.33}, "tags": [["热销", 30], ["常规", 19], ["低价", 17], ["新品", 13], ["爆发", 11], ["品牌", 8], ["对标", 8], ["细分", 6]], "batches": [{"label": "12-26 18:00", "n": 52}, {"label": "12-27 11:30", "n": 82}, {"label": "12-27 18:00", "n": 112}], "bands": [{"k": "≤20", "n": 19}, {"k": "20–50", "n": 11}, {"k": "50–100", "n": 22}, {"k": "100–300", "n": 32}, {"k": "300–800", "n": 11}, {"k": ">800", "n": 3}], "matrix": {"plats": ["1688", "Alibaba.com", "Amazon", "eBay", "AliExpress", "Temu"], "rows": {"灯管/支架灯": {"1688": 3, "Alibaba.com": 0, "Amazon": 2, "eBay": 0, "AliExpress": 2, "Temu": 0, "其他": 3}, "工矿灯": {"1688": 4, "Alibaba.com": 3, "Amazon": 5, "eBay": 0, "AliExpress": 0, "Temu": 0, "其他": 0}, "投光灯": {"1688": 8, "Alibaba.com": 5, "Amazon": 6, "eBay": 5, "AliExpress": 0, "Temu": 1, "其他": 0}, "智能照明": {"1688": 0, "Alibaba.com": 4, "Amazon": 4, "eBay": 0, "AliExpress": 3, "Temu": 0, "其他": 0}, "氛围灯": {"1688": 0, "Alibaba.com": 2, "Amazon": 3, "eBay": 1, "AliExpress": 2, "Temu": 2, "其他": 0}, "泳池灯": {"1688": 1, "Alibaba.com": 9, "Amazon": 0, "eBay": 0, "AliExpress": 0, "Temu": 0, "其他": 0}, "三防灯": {"1688": 10, "Alibaba.com": 5, "Amazon": 0, "eBay": 0, "AliExpress": 0, "Temu": 0, "其他": 2}, "太阳能与移动照明": {"1688": 4, "Alibaba.com": 0, "Amazon": 2, "eBay": 3, "AliExpress": 1, "Temu": 4, "其他": 0}, "防爆灯": {"1688": 3, "Alibaba.com": 0, "Amazon": 0, "eBay": 0, "AliExpress": 0, "Temu": 0, "其他": 0}}}, "products": [{"plat": "1688", "cat": "三防灯", "title": "不锈钢防腐 LED-T8 三防灯 直插式密封防水 车库洗车房商用长条灯", "brand": "深圳市宝安区西乡新东方之光照明厂", "cur": "CNY", "price": 122.0, "basis": "批发/起订价", "w": null, "lm": null, "cct": "", "ip": "", "sig": "1套起订，7天包换", "tag": "常规", "market": "CN", "url": "https://www.1688.com/chanpin/-B7C0CBAEC3DCB1D5B5C6.html", "note": "不锈钢+T8三防结构，122元/套"}, {"plat": "Alibaba.com", "cat": "三防灯", "title": "Wholesale High Brightness Tri-proof Light AC220-240V 120LM/W IP66 LED Tri-proof Light", "brand": "Ningbo Everstar", "cur": "USD", "price": 4.05, "basis": "批发/起订价", "w": null, "lm": null, "cct": "", "ip": "IP66", "sig": "已售101件，评分5.0，光效120lm/W", "tag": "对标", "market": "CN", "url": "https://www.alibaba.com/showroom/ip66-led-light_6.html", "note": "4.05-6.21美元，取下限；MOQ 1000，适合批量对标"}, {"plat": "1688", "cat": "三防灯", "title": "全塑PC三防灯 畜牧养殖农场高亮IP65防水防潮冷库一体应急密闭灯管", "brand": "中山市中楠照明", "cur": "CNY", "price": 9.8, "basis": "批发/起订价", "w": null, "lm": null, "cct": "", "ip": "IP65", "sig": "10条起订，破损包赔", "tag": "低价", "market": "CN", "url": "https://www.1688.com/chanpin/-B7C0CBAEC3DCB1D5B5C6.html", "note": "全塑PC一体式三防灯管，9.8元/条（10条起）"}, {"plat": "Temu", "cat": "太阳能与移动照明", "title": "2pcs Commercial Grade Solar Street Lights with Remote Control", "brand": "Temu 白牌", "cur": "USD", "price": 161.13, "basis": "零售价", "w": null, "lm": null, "cct": "", "ip": "", "sig": "Klarna 标注 Trending", "tag": "常规", "market": "US", "url": "https://www.klarna.com/us/shopping/cl/cl460/Lighting/?man_id=273408", "note": "2只装商用级太阳能路灯，可分期；比价站展示价"}, {"plat": "eBay", "cat": "太阳能与移动照明", "title": "2 Pack Solar LED Motion Sensor Lights IP65 Waterproof Outdoor Security Wall", "brand": "Unbranded", "cur": "USD", "price": 18.29, "basis": "零售价", "w": null, "lm": null, "cct": "", "ip": "IP65", "sig": "已售621件", "tag": "热销", "market": "US", "url": "https://www.ebay.com/b/Solar-Street-Lamps-Lights/94940/bn_7117131641", "note": "2只装太阳能人体感应壁灯"}, {"plat": "Temu", "cat": "太阳能与移动照明", "title": "Solar Path Lights 6 pcs Multicolour", "brand": "Temu 白牌", "cur": "USD", "price": 14.56, "basis": "零售价", "w": null, "lm": null, "cct": "", "ip": "", "sig": "Klarna 标注 Trending", "tag": "热销", "market": "US", "url": "https://www.klarna.com/us/shopping/cl/cl460/Lighting/?man_id=273408", "note": "6只装太阳能庭院地插灯，多色"}, {"plat": "eBay", "cat": "太阳能与移动照明", "title": "3PCS Outdoor Solar Wall Light LED Motion Sensor Bright Flood Street Lamp 3 Modes", "brand": "Unbranded", "cur": "USD", "price": 13.75, "basis": "零售价", "w": null, "lm": null, "cct": "", "ip": "", "sig": "已售5,551件（类目页最高销量之一）", "tag": "爆发", "market": "US", "url": "https://www.ebay.com/b/Solar-Street-Lamps-Lights/94940/bn_7117131641", "note": "3只装，3种照明模式，免国际运费"}, {"plat": "1688", "cat": "太阳能与移动照明", "title": "新款户外防水太阳能LED柱头灯 双色温6000K/3000K IP65", "brand": "惠州市亿朗创新科技", "cur": "CNY", "price": 81.4, "basis": "批发/起订价", "w": null, "lm": null, "cct": "", "ip": "IP65", "sig": "1只起订，回头率18%", "tag": "新品", "market": "CN", "url": "https://www.1688.com/chanpin/-B4B4D0C2CCABD1F4C4DCB5C6.html", "note": "太阳能柱头/柱盖灯，双色温，81.4元/只"}, {"plat": "eBay", "cat": "太阳能与移动照明", "title": "990000LM LED Solar Street Light Commercial Dusk To Dawn Outdoor Road Wall Lamp", "brand": "Unbranded", "cur": "USD", "price": 9.49, "basis": "零售价", "w": null, "lm": null, "cct": "", "ip": "", "sig": "已售1,391件", "tag": "低价", "market": "US", "url": "https://www.ebay.com/b/Solar-Street-Lamps-Lights/94940/bn_7117131641", "note": "虚标流明型低价走量款，标题流明数不可作为真实光通量"}, {"plat": "AliExpress", "cat": "太阳能与移动照明", "title": "Wholesale DC 5V and AC 85-265V Dimmable LED Indoor Emergency Lights", "brand": "Zhongshan Baihuitong", "cur": "USD", "price": 1.72, "basis": "批发/起订价", "w": null, "lm": null, "cct": "", "ip": "", "sig": "评分4.9，100件起订", "tag": "低价", "market": "Global", "url": "https://www.accio.ai/find-product/aliexpress-led-light", "note": "应急球泡灯，1.72-1.90美元区间，取下限"}, {"plat": "1688", "cat": "工矿灯", "title": "新款LED工矿灯 大功率三色飞碟灯 100W 户外工程球场聚光灯", "brand": "中山市三正照明", "cur": "CNY", "price": 87.0, "basis": "批发/起订价", "w": 100.0, "lm": null, "cct": "", "ip": "", "sig": "已售100+件", "tag": "新品", "market": "CN", "url": "https://s.1688.com/kq/-B4F3B9A6C2CAB9A4B3CCB5C6.html", "note": "100W三色飞碟工矿灯，87元/只"}, {"plat": "1688", "cat": "工矿灯", "title": "LED UFO工矿灯大功率 100W 150W 200W 300W 工业吊灯飞碟灯", "brand": "中山市万盏星照明", "cur": "CNY", "price": 33.0, "basis": "批发/起订价", "w": 100.0, "lm": null, "cct": "", "ip": "", "sig": "1只起订，诚信通5年", "tag": "低价", "market": "CN", "url": "https://s.1688.com/kq/-B4F3B9A6C2CAB9A4B3CCB5C6.html", "note": "100-300W同价段报价，33元/只起，功率选配需询价"}, {"plat": "Alibaba.com", "cat": "投光灯", "title": "1000W Stadium Flood Light 180000lm IP67 Commercial IK08 5 Years Warranty High Mast", "brand": "Shenzhen Hofo (Hofoled)", "cur": "USD", "price": 59.9, "basis": "批发/起订价", "w": 1000.0, "lm": 180000.0, "cct": "", "ip": "IP67", "sig": "5年质保，MOQ 2", "tag": "细分", "market": "CN", "url": "https://www.alibaba.com/showroom/professinal-led-flood-light.html", "note": "59.90-98.50美元，取下限；180lm/W级高塔灯"}, {"plat": "eBay", "cat": "投光灯", "title": "Bell + Howell Bionic Flood Light 2 Pack Solar 89 LEDs Waterproof Motion", "brand": "Bell + Howell", "cur": "USD", "price": 25.05, "basis": "零售价", "w": null, "lm": null, "cct": "", "ip": "", "sig": "已售138件", "tag": "热销", "market": "US", "url": "https://www.ebay.com/b/Solar-LED-Dusk-to-Dawn-Security-Lights/183393/bn_56902275", "note": "2只装太阳能感应泛光灯，89颗LED，免运费"}, {"plat": "Temu", "cat": "投光灯", "title": "Floodlight 6500K Color IP67 Waterproof Automatically Turns On", "brand": "Temu 白牌", "cur": "USD", "price": 11.08, "basis": "零售价", "w": null, "lm": null, "cct": "6500", "ip": "IP67", "sig": "降价49%（原价21.68美元）", "tag": "低价", "market": "US", "url": "https://www.klarna.com/us/shopping/cl/cl460/Lighting/?cat=41711473-42884975&man_id=273408", "note": "6500K冷白，IP67，光控自动开关"}, {"plat": "Alibaba.com", "cat": "投光灯", "title": "Professional Stadium Tennis Court Lighting 100-1000W IP65 LED Stadium Flood Light", "brand": "Zhongshan Shinyland", "cur": "USD", "price": 8.63, "basis": "批发/起订价", "w": null, "lm": null, "cct": "", "ip": "IP65", "sig": "已售1,372件，评分5.0", "tag": "爆发", "market": "CN", "url": "https://www.alibaba.com/showroom/professinal-led-flood-light.html", "note": "8.63-78.96美元按功率分档，取100W档下限；MOQ 5"}, {"plat": "1688", "cat": "投光灯", "title": "冠亚 长城S1系列 LED投光灯 IP65防水工业车间厂房户外射灯", "brand": "冠亚（临沂东南照明）", "cur": "CNY", "price": 29.9, "basis": "批发/起订价", "w": null, "lm": null, "cct": "", "ip": "IP65", "sig": "5个起订，主打工程款", "tag": "品牌", "market": "CN", "url": "https://s.1688.com/kq/-6C6564B9A4D2B5D5D5C3F7B5C6.html", "note": "长城S1工程款，29.9元/个（5个起）"}, {"plat": "Alibaba.com", "cat": "投光灯", "title": "Wholesale IP65 Waterproof 30W-400W Bright Outdoor Security Industrial LED Flood Light", "brand": "Zhongshan Anhang", "cur": "USD", "price": 3.19, "basis": "批发/起订价", "w": null, "lm": null, "cct": "", "ip": "IP65", "sig": "已售736件，评分4.5", "tag": "热销", "market": "CN", "url": "https://www.alibaba.com/showroom/professinal-led-flood-light.html", "note": "3.19-24.10美元按功率，取30W档下限；MOQ 10"}, {"plat": "Alibaba.com", "cat": "投光灯", "title": "Integrated DOB 100-265V IP65 IK06 CRI80 3000K/6500K 10000Lm 100W Slim Flood Light", "brand": "Zhongshan Qisen Lighting", "cur": "USD", "price": 0.98, "basis": "批发/起订价", "w": 100.0, "lm": 10000.0, "cct": "", "ip": "IP65", "sig": "100件起订，超低价DOB方案", "tag": "低价", "market": "CN", "url": "https://www.alibaba.com/showroom/led-floodlight-approved-ce-rohs.html", "note": "0.98-4.31美元，取100W下限；10000lm/100W≈100lm/W"}, {"plat": "Amazon", "cat": "智能照明", "title": "Govee Smart Bulb GU10 RGBWW 4 Pack", "brand": "Govee", "cur": "GBP", "price": null, "basis": "未标价", "w": null, "lm": 400.0, "cct": "", "ip": "", "sig": "新进入Amazon UK照明与智能家居Top8（4只装）", "tag": "新品", "market": "UK", "url": "https://bricktrust.co.uk/news/best-sellers-lighting-2026-12-09", "note": "400lm/只，4只装；榜单速报未给页面价格，故价格留空"}, {"plat": "eBay", "cat": "氛围灯", "title": "eufy Outdoor LED Lights S4 3D Radar-Activated IP67 Waterproof 100ft AI Theme", "brand": "Eufy", "cur": "USD", "price": 324.99, "basis": "零售价", "w": null, "lm": null, "cct": "", "ip": "IP67", "sig": "已售17件，10人加购，原价499.99美元", "tag": "品牌", "market": "US", "url": "https://www.ebay.com/itm/136592038826", "note": "100英尺/72颗灯珠，60lm/颗，RGBWW混色+雷达感应，支持Matter"}, {"plat": "Temu", "cat": "氛围灯", "title": "Hexagon LED Music Wall Lights 6 pcs", "brand": "Temu 白牌", "cur": "USD", "price": 18.56, "basis": "零售价", "w": null, "lm": null, "cct": "", "ip": "", "sig": "墙面灯类新品上架", "tag": "新品", "market": "US", "url": "https://www.klarna.com/us/shopping/cl/cl460/Lighting/?cat=41711473-42884975&man_id=273408", "note": "6块六边形拼装音乐律动墙灯"}, {"plat": "Amazon", "cat": "氛围灯", "title": "Cupic Cupid 49' Smart Permanent Outdoor Lights", "brand": "Cupic / SEMPERFUN", "cur": "USD", "price": 18.49, "basis": "零售价", "w": null, "lm": null, "cct": "", "ip": "", "sig": "48小时特价（原价36.99，用码减50%）", "tag": "低价", "market": "US", "url": "https://bensbargains.com/c/lighting/", "note": "49英尺智能常亮户外灯串；券后价18.49美元，原价36.99美元，需用码TOG3UGAT"}, {"plat": "Amazon", "cat": "氛围灯", "title": "Paladone Super Mario Question Block Neon Light", "brand": "Paladone", "cur": "USD", "price": 15.0, "basis": "零售价", "w": null, "lm": null, "cct": "", "ip": "", "sig": "当日促销（原价25美元）", "tag": "常规", "market": "US", "url": "https://bensbargains.com/c/lighting/", "note": "IP联名霓虹氛围灯，12月26日上新促销价15美元"}, {"plat": "Amazon", "cat": "氛围灯", "title": "ACENZ 16-Color Ocean Wave Projector Night Light with Remote", "brand": "ACENZ / Danqing", "cur": "USD", "price": 7.49, "basis": "零售价", "w": null, "lm": null, "cct": "", "ip": "", "sig": "券后5折（原价14.98美元）", "tag": "低价", "market": "US", "url": "https://bensbargains.com/c/lighting/", "note": "16色海浪投影小夜灯；14.98美元用码M6769T1H减半"}, {"plat": "AliExpress", "cat": "氛围灯", "title": "RGB LED Smart Home Lights 3D 80 APP Control with USB Interface", "brand": "Suzhou Bright Best", "cur": "USD", "price": 5.55, "basis": "批发/起订价", "w": null, "lm": null, "cct": "", "ip": "", "sig": "评分4.8，2件起订", "tag": "新品", "market": "Global", "url": "https://www.accio.ai/find-product/aliexpress-led-light", "note": "3D立体RGB氛围灯，5.55-7.12美元区间，取下限"}, {"plat": "1688", "cat": "泳池灯", "title": "跨境遥控LED潜水灯水底灯暖白IP68防水泳池灯鱼缸花瓶景观水下灯", "brand": "东莞市致恒光电", "cur": "CNY", "price": 1.2, "basis": "批发/起订价", "w": null, "lm": null, "cct": "", "ip": "IP68", "sig": "已售1k+件", "tag": "爆发", "market": "CN", "url": "https://www.1688.com/chanpin/-B7C0CBAEC3DCB1D5B5C6.html", "note": "1.2元/只超低价潜水灯，跨境走量款"}, {"plat": "AliExpress", "cat": "灯管/支架灯", "title": "Good Quality Triproof LED Light IP66 1.2m Sensor Light", "brand": "Cixi Yuanhui Lighting", "cur": "USD", "price": 9.0, "basis": "批发/起订价", "w": null, "lm": null, "cct": "", "ip": "IP66", "sig": "供应商评分5.0，200件起订", "tag": "对标", "market": "Global", "url": "https://www.accio.ai/find-product/aliexpress-led-light", "note": "1.2m三防支架灯带感应，9-13美元区间，取区间下限"}, {"plat": "AliExpress", "cat": "灯管/支架灯", "title": "Adled 14 LEDs/m Constant Current LED Bar Light 3000K/4000K/6500K Adjustable", "brand": "Adled Light", "cur": "USD", "price": 4.8, "basis": "批发/起订价", "w": null, "lm": null, "cct": "", "ip": "", "sig": "评分4.6，100米起订", "tag": "细分", "market": "Global", "url": "https://www.accio.ai/find-product/aliexpress-led-light", "note": "按米计价4.80-5.70美元/米，取下限；灯箱/标识用线性光源"}, {"plat": "1688", "cat": "防爆灯", "title": "LED防爆灯 化工厂加油站防腐防水防尘防爆投光灯", "brand": "常州沈防照明", "cur": "CNY", "price": 103.0, "basis": "批发/起订价", "w": null, "lm": null, "cct": "", "ip": "", "sig": "1只起订，诚信通5年", "tag": "细分", "market": "CN", "url": "https://s.1688.com/kq/-6C6564B9A4D2B5D5D5C3F7B5C6.html", "note": "化工厂/加油站场景防爆投光灯，103元/只"}], "trends": [{"topic": "2027中国LED光源行业洞察：应用市场仅个位数增长，封装提价与车灯/智能照明接棒", "signal": "总量温和修复、结构分化加剧；通用照明量价双弱，增量转向车规级与智能高附加值产品，低价通用款份额继续被挤", "data": "2026年中国LED照明应用市场约5150亿元(+1.5%)，2027年约5305亿元(+3.0%)；2025/8-2026/1木林森等封装提价5%-10%，2026前三季毛利率回升至28.24%；中国智能车灯2026年156亿→2027年239亿元；全球智能照明130亿→147亿美元；2026年1-9月照明出口277.5亿美元(-1.8%)", "action": "外贸报价把“光效+显色+质保年限”写进主参数，别只拼单价；三防/投光类优先切高光效与可调色温版本，规避通用款价格战", "cat": "全品类", "src": "https://www.docin.com/p-5031896054.html", "ts": "2026-12-27 18:00"}, {"topic": "铜铝2027年供需分化：铜价中枢抬升、铝价逐季回落，灯具成本端先扬后抑", "signal": "铜受AI与电网需求支撑中枢上移，铝因中东复产+印尼投产转为过剩；铝外壳成本压力下半年缓解，铜线/驱动成本全年偏紧", "data": "机构预计2027年精炼铜过剩10.4万吨→36.8万吨(ICSG)，中金铜价季度13500/14000/15000/14500美元/吨；电解铝供应增量约309万吨、需求约160万吨、过剩约150万吨，中金铝价3000/2800/2700/2600美元/吨", "action": "2027上半年铝制灯具报价预留3%-5%成本缓冲；铜绕组驱动与线材锁价，长约客户加成本联动条款", "cat": "全品类", "src": "http://www.cnfin.com/dz-lb/detail/20261203/4503810_1.html", "ts": "2026-12-27 18:00"}, {"topic": "TrendForce：Q4四层PCB涨价10%-15%推高LED显示BOM，Q1'27高端板续涨、常规板趋稳", "signal": "电子级玻纤布紧缺由AI算力传导至LED制造；高端板材成本继续上行，常规两层板趋稳，产品结构决定毛利", "data": "P1.25产品四层PCB成本Q4环比+10%-15%，整体BOM环比+2%；MiP封装价降约9%、BOM降约4%；Q1'27高端PCB涨幅放缓、常规两层板持平或下降", "action": "工程类灯具（含控制/驱动板）按板层数分档报价，高端方案改用MiP/集成驱动以降BOM；对客户说明Q1价格窗口", "cat": "专业照明", "src": "https://www.aivon.com/blog/industry-insights/four-layer-pcb-costs-rise-10-to-15-amid-e-glass-supply-tightness/", "ts": "2026-12-27 18:00"}, {"topic": "数字光控上车：Nichia+Infineon µPLS用于雷克萨斯ES自适应远光，ams OSRAM加码Micro LED AR", "signal": "像素级光控从概念进入量产；车规与AR两条线同时拉动高可靠micro-LED需求，通用照明厂商的“智能/可编程光”卖点被强化", "data": "Koito为雷克萨斯ES开发高清ADB头灯，约16,000颗micro-LED逐像素PWM控制，为日本首次量产；µPLS为全球首个三维集成像素光源；ams OSRAM在德国新开两个Micro LED显示工程师岗位", "action": "智能照明产品线补“可编程配光/场景动画”卖点；对工程客户推DALI-2+可编程配光方案，与车规级光控叙事对齐", "cat": "智能照明", "src": "https://www.ledinside.com/news/2026/12/2026_12_23_05", "ts": "2026-12-27 18:00"}, {"topic": "全球LED照明规模与渠道重构：2026年约1107.6亿美元，欧洲品牌转合伙人模式、关厂整合", "signal": "市场规模稳增但渠道与产能重组加速；Signify等欧洲品牌退出直销，ODM/分销伙伴机会增加，同时欧洲本地制造收缩", "data": "Mordor：2026年1107.6亿美元→2032年1410亿美元，CAGR约5.09%，亚太最大、中东非增速最快；Signify奥地利专业业务2027年1月起改为合伙人模式；Zumtobel 2026年12月关停法国Les Andelys工厂；Fagerhult把LTS产线转至瑞典与中国", "action": "主动接触Signify/ELEKTRON类合伙人体系做二线供应；把“中国+东南亚双产地”写进报价单，应对关税与原产地规则", "cat": "全品类", "src": "https://www.mordorintelligence.com/industry-reports/led-lighting-market", "ts": "2026-12-27 18:00"}]};
+
+var I18N = {
+  en: {
+    nav_site:"Karylite LED site", nav_live:"Live platform", nav_data:"Market Data", btn_live:"Live platform", btn_live2:"Open the live platform →",
+    eyebrow:"Karylite · Market Intelligence",
+    h1a:"LED Lighting", h1b:"Market Data Center",
+    lead:"Hot-selling SKUs, technical parameters and industry signals for the LED lighting business, collected twice daily from Amazon, eBay, AliExpress, Alibaba.com, 1688 and Temu — bestseller lists, category pages, price-comparison sites and public research reports.",
+    k_products:"Products tracked", k_today:"New today", k_trends:"Trend signals",
+    k_plats:"Platforms", k_cats:"Categories", k_latest:"Latest collection",
+    u_rec:"records", u_sig:"signals", u_plat:"platforms", u_cat:"categories",
+    s1:"Coverage & scale", s1t:"01", s2:"Category × platform matrix", s2t:"02",
+    s3:"Hot-selling SKUs, latest batch", s3t:"03", s4:"Industry signals & new launches", s4t:"04",
+    s2p:"Where each category is sourced from",
+    s4p:"From LEDinside, TrendForce, research houses and brand news",
+    c_plat:"Samples by platform", c_plat_sub:"Public bestseller / category listings",
+    c_band:"Price band mix (CNY)", c_band_sub:"Records with a listed price",
+    c_cat:"Samples by category", c_cat_sub:"Nine LED product categories",
+    c_avg:"Avg price by category", c_avg_sub:"CNY, converted at collection time",
+    c_cum:"Cumulative samples by batch", c_cum_sub:"11:30 and 18:00 collection runs",
+    th_cat:"Category", th_total:"Total", th_avg:"Avg CNY", th_other:"Others",
+    sku_plat:"Platform", sku_cat:"Category", sku_title:"Product (source title)", sku_price:"Price",
+    sku_w:"Power W", sku_lm:"Lumen lm", sku_cct:"CCT K", sku_ip:"IP", sku_sig:"Heat signal", sku_tag:"Tag",
+    all:"All", all_cat:"All categories", pro_cat:"Professional lighting",
+    cta_t:"This page is a live-data gateway",
+    cta_p:"Charts and tables here are a snapshot regenerated from the Feishu Base platform. The Base holds every record, formula fields, filters and the interactive dashboard — it refreshes automatically as each collection batch lands.",
+    f1:"Data collected from public bestseller lists, category pages and public reports only. Parameters follow the source page; blank fields mean not published, never estimated.",
+    f2:"Karylite · Dongguan Karylite Technology Co., Ltd.",
+    snap:"Snapshot", records:"records", na:"—"
+  },
+  zh: {
+    nav_site:"Karylite LED 官网", nav_live:"实时平台", nav_data:"市场数据", btn_live:"实时平台", btn_live2:"打开实时数据平台 →",
+    eyebrow:"KARYLITE · 市场情报",
+    h1a:"LED 照明", h1b:"全球电商数据平台",
+    lead:"面向 LED 照明业务的热卖产品、技术参数与行业信号，每天 11:30 与 18:00 从 Amazon、eBay、速卖通、阿里国际站、1688、Temu 等平台的公开榜单、类目页、比价站与公开研究报告采集。",
+    k_products:"累计产品样本", k_today:"今日新增", k_trends:"趋势信号",
+    k_plats:"覆盖平台", k_cats:"覆盖品类", k_latest:"最近采集",
+    u_rec:"条", u_sig:"条", u_plat:"个", u_cat:"个品类",
+    s1:"覆盖与规模", s1t:"01", s2:"品类 × 平台矩阵", s2t:"02",
+    s3:"最新批次热卖产品", s3t:"03", s4:"行业趋势与新品信号", s4t:"04",
+    s2p:"各品类的货源平台分布",
+    s4p:"来源：LEDinside、TrendForce、研究机构与品牌动态",
+    c_plat:"各平台样本数", c_plat_sub:"公开榜单与类目页",
+    c_band:"折人民币价格带分布", c_band_sub:"仅统计标注价格的记录",
+    c_cat:"各品类样本数", c_cat_sub:"九大 LED 品类",
+    c_avg:"各品类平均折人民币价", c_avg_sub:"按采集时汇率折算",
+    c_cum:"批次累计样本", c_cum_sub:"11:30 与 18:00 两批次",
+    th_cat:"品类", th_total:"合计", th_avg:"均价 CNY", th_other:"其他",
+    sku_plat:"平台", sku_cat:"品类", sku_title:"商品标题（原文）", sku_price:"价格",
+    sku_w:"功率 W", sku_lm:"光通量 lm", sku_cct:"色温 K", sku_ip:"防护", sku_sig:"热卖信号", sku_tag:"标签",
+    all:"全部", all_cat:"全品类", pro_cat:"专业照明",
+    cta_t:"本页是实时数据的入口，不是数据终点",
+    cta_p:"页面图表与表格由飞书多维表格平台「LED照明全球电商数据平台」的快照生成；平台内保留全部记录、公式字段、筛选视图与交互看板，每批采集落库后自动刷新。",
+    f1:"仅采集公开榜单、类目页与公开报告；参数以来源页原文为准，空值代表原页面未公开，不做估算。",
+    f2:"东莞市凯瑞莱特科技有限公司 · Karylite",
+    snap:"快照", records:"条记录", na:"—"
+  }
+};
+
+var LANG = (localStorage.getItem('karylite_lang') || (navigator.language||'en').indexOf('zh')===0 ? 'zh' : 'en');
+LANG = localStorage.getItem('karylite_lang') || ((navigator.language||'en').toLowerCase().indexOf('zh')===0 ? 'zh' : 'en');
+function t(k){ var d=I18N[LANG]||I18N.en; return d[k]!==undefined?d[k]:(I18N.en[k]||k); }
+function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
+function num(v,d){ if(v===null||v===undefined||v==='') return t('na'); var n=Number(v); if(isNaN(n)) return esc(v); return n.toLocaleString('en-US',{maximumFractionDigits:(d===undefined?0:d)}); }
+var PLATN={en:{"品牌官网":"Brand site","垂直站/官网":"Vertical site"},zh:{}};
+var CATN={en:{"三防灯":"Tri-proof","投光灯":"Floodlight","工矿灯":"High bay","灯管/支架灯":"Tube / batten","泳池灯":"Pool light","智能照明":"Smart lighting","氛围灯":"Ambient","太阳能与移动照明":"Solar & portable","防爆灯":"Explosion-proof"},zh:{}};
+var TAGN={en:{"爆发":"Breakout","热销":"Hot","新品":"New","常规":"Regular","低价":"Low price","品牌":"Brand","对标":"Benchmark","细分":"Niche"},zh:{}};
+var BASISN={en:{"零售价":"retail","批发/起订价":"wholesale / MOQ","未标价":"not listed","询价":"RFQ"},zh:{}};
+function loc(map,x){ var d=map[LANG]; return (d&&d[x])?d[x]:x; }
+function catN(x){ return loc(CATN,x); }
+function tagN(x){ return loc(TAGN,x); }
+function basisN(x){ return loc(BASISN,x); }
+function tagCls(x){ return x==='爆发'?'boom':(x==='热销'?'hot':(x==='新品'?'new':'')); }
+
+function applyI18n(){
+  document.documentElement.lang = LANG==='zh'?'zh-CN':'en';
+  document.querySelectorAll('[data-k]').forEach(function(el){ el.textContent = t(el.getAttribute('data-k')); });
+  document.getElementById('lang').value = LANG;
+}
+
+function renderKpis(){
+  var m = D.meta;
+  var cards = [
+    {v:num(m.total), u:t('u_rec'), l:t('k_products'), d:'+'+m.todayProducts+' '+t('k_today')},
+    {v:num(m.trends), u:t('u_sig'), l:t('k_trends'), d:'+'+m.todayTrends+' '+t('k_today')},
+    {v:num(m.plats), u:t('u_plat'), l:t('k_plats'), d:''},
+    {v:num(m.cats), u:'', l:t('k_cats'), d:''},
+    {v:esc(m.latest.slice(11)), u:'', l:t('k_latest')+' · '+esc(m.latest.slice(0,10)), d:''}
+  ];
+  document.getElementById('kpis').innerHTML = cards.map(function(c){
+    return '<div class="kpi"><b>'+c.v+(c.u?'<span class="u">'+c.u+'</span>':'')+'</b>'+
+      '<small>'+esc(c.l)+(c.d?' <span class="delta">'+esc(c.d)+'</span>':'')+'</small></div>';
+  }).join('');
+  document.getElementById('snapNote').textContent = t('snap')+' '+m.snapshot+' · '+m.total+' '+t('records');
+  document.getElementById('batchNote').textContent = m.latest;
+}
+
+function renderPlats(){
+  var max = D.plats[0][1] || 1;
+  document.getElementById('platBars').innerHTML = D.plats.map(function(p){
+    var pct = Math.max(6, p[1]/max*100);
+    return '<div class="brow"><span class="n">'+esc(loc(PLATN,p[0]))+'</span>'+
+      '<span class="track"><span class="fill" style="width:'+pct+'%"></span></span>'+
+      '<span class="v">'+p[1]+'</span></div>';
+  }).join('');
+}
+
+function svgOpen(w,h){ return '<svg class="chart" viewBox="0 0 '+w+' '+h+'" style="width:100%;height:auto">'; }
+
+function renderBands(){
+  var total = D.bands.reduce(function(a,b){return a+b.n;},0) || 1, w=340,h=170,pad=24;
+  var bw = (w-pad*2)/D.bands.length;
+  var maxBand = Math.max.apply(null, D.bands.map(function(b){return b.n;})) || 1;
+  var s = svgOpen(w,h);
+  s += '<line x1="'+pad+'" y1="'+(h-26)+'" x2="'+(w-pad)+'" y2="'+(h-26)+'" stroke="rgba(255,255,255,.12)"/>';
+  D.bands.forEach(function(b,i){
+    var bh = (b.n/maxBand)*(h-70), x = pad+i*bw+6, y = h-26-bh;
+    s += '<rect x="'+x+'" y="'+y+'" width="'+(bw-12)+'" height="'+Math.max(bh,1)+'" rx="4" fill="#f0a63c" fill-opacity="'+(0.95-i*0.12)+'"/>';
+    s += '<text x="'+(x+(bw-12)/2)+'" y="'+(y-6)+'" text-anchor="middle" fill="#c8d3de" font-size="10">'+b.n+'</text>';
+    s += '<text x="'+(x+(bw-12)/2)+'" y="'+(h-9)+'" text-anchor="middle" fill="#8d9cab" font-size="9.5">'+esc(b.k)+'</text>';
+  });
+  s += '</svg>';
+  document.getElementById('bandChart').innerHTML = s;
+}
+
+function renderCats(){
+  var w=340,h=210,pad=22, bh=15, gap=8;
+  var max = D.cats[0][1] || 1;
+  var s = svgOpen(w,h);
+  D.cats.slice(0,9).forEach(function(c,i){
+    var y = 10+i*(bh+gap), len = Math.max(2, c[1]/max*(w-pad-96-34));
+    s += '<text x="'+pad+'" y="'+(y+11)+'" fill="#b9c6d2" font-size="10">'+esc(catN(c[0]))+'</text>';
+    s += '<rect x="'+(pad+96)+'" y="'+y+'" width="'+len+'" height="'+bh+'" rx="4" fill="rgba(79,179,169,'+(0.85-i*0.07)+')"/>';
+    s += '<text x="'+(pad+96+len+7)+'" y="'+(y+11.5)+'" fill="#e6edf3" font-size="10">'+c[1]+'</text>';
+  });
+  s += '</svg>';
+  document.getElementById('catChart').innerHTML = s;
+}
+
+function renderAvg(){
+  var rows = D.cats.map(function(c){ return [c[0], D.catPrice[c[0]]]; })
+    .filter(function(r){ return r[1]; }).sort(function(a,b){ return b[1]-a[1]; });
+  var w=340,h=210,pad=22,bh=15,gap=8;
+  var max = rows.length?rows[0][1]:1;
+  var s = svgOpen(w,h);
+  rows.forEach(function(r,i){
+    var y=10+i*(bh+gap), len=Math.max(2, r[1]/max*(w-pad-96-52));
+    s += '<text x="'+pad+'" y="'+(y+11)+'" fill="#b9c6d2" font-size="10">'+esc(catN(r[0]))+'</text>';
+    s += '<rect x="'+(pad+96)+'" y="'+y+'" width="'+len+'" height="'+bh+'" rx="4" fill="rgba(240,166,60,'+(0.88-i*0.08)+')"/>';
+    s += '<text x="'+(pad+96+len+7)+'" y="'+(y+11.5)+'" fill="#e6edf3" font-size="10">¥'+num(r[1],0)+'</text>';
+  });
+  s += '</svg>';
+  document.getElementById('avgChart').innerHTML = s;
+}
+
+function renderCum(){
+  var w=340,h=170,pad=26;
+  var pts = D.batches, max = pts[pts.length-1].n || 1;
+  var xstep = pts.length>1 ? (w-pad*2)/(pts.length-1) : 0;
+  var d = pts.map(function(p,i){
+    var x = pad+i*xstep, y = (h-34) - (p.n/max)*(h-64);
+    return {x:x,y:y,n:p.n,l:p.label};
+  });
+  var s = svgOpen(w,h);
+  s += '<line x1="'+pad+'" y1="'+(h-30)+'" x2="'+(w-pad)+'" y2="'+(h-30)+'" stroke="rgba(255,255,255,.12)"/>';
+  s += '<polyline fill="none" stroke="#f0a63c" stroke-width="2" points="'+d.map(function(p){return p.x+','+p.y;}).join(' ')+'"/>';
+  d.forEach(function(p){
+    s += '<circle cx="'+p.x+'" cy="'+p.y+'" r="3.6" fill="#f0a63c"/>';
+    s += '<text x="'+p.x+'" y="'+(p.y-9)+'" text-anchor="middle" fill="#e6edf3" font-size="10">'+p.n+'</text>';
+    s += '<text x="'+p.x+'" y="'+(h-16)+'" text-anchor="middle" fill="#8d9cab" font-size="9">'+esc(p.l)+'</text>';
+  });
+  s += '</svg>';
+  document.getElementById('cumChart').innerHTML = s;
+}
+
+function renderMatrix(){
+  var plats = D.matrix.plats, rows = D.matrix.rows, cats = Object.keys(rows);
+  var colTot = {}; plats.forEach(function(p){colTot[p]=0;}); colTot['其他']=0;
+  var html = '<table><thead><tr><th>'+t('th_cat')+'</th>';
+  plats.forEach(function(p){ html += '<th class="num">'+esc(p)+'</th>'; });
+  html += '<th class="num">'+t('th_other')+'</th><th class="num">'+t('th_total')+'</th><th class="num">'+t('th_avg')+'</th></tr></thead><tbody>';
+  var tot = 0, avgAcc = [];
+  cats.sort(function(a,b){
+    var ta = 0, tb = 0;
+    for (var k in rows[a]) ta+=rows[a][k];
+    for (var k2 in rows[b]) tb+=rows[b][k2];
+    return tb-ta;
+  });
+  cats.forEach(function(c){
+    var sum = 0;
+    html += '<tr><td>'+esc(catN(c))+'</td>';
+    plats.forEach(function(p){ var v=rows[c][p]||0; sum+=v; colTot[p]+=v;
+      html += '<td class="num">'+(v||'<span style="color:#3c4a57">·</span>')+'</td>'; });
+    var o = rows[c]['其他']||0; sum+=o; colTot['其他']+=o; tot+=sum;
+    html += '<td class="num">'+(o||'<span style="color:#3c4a57">·</span>')+'</td>';
+    html += '<td class="num"><b>'+sum+'</b></td>';
+    html += '<td class="num">'+(D.catPrice[c]?'¥'+num(D.catPrice[c],0):'—')+'</td></tr>';
+  });
+  html += '</tbody><tfoot><tr><td><b>'+t('th_total')+'</b></td>';
+  plats.forEach(function(p){ html += '<td class="num"><b>'+colTot[p]+'</b></td>'; });
+  html += '<td class="num"><b>'+colTot['其他']+'</b></td><td class="num"><b>'+tot+'</b></td><td></td></tr></tfoot></table>';
+  document.getElementById('matrixBox').innerHTML = html;
+}
+
+var catFilter = 'all';
+function renderChips(){
+  var cats = {};
+  D.products.forEach(function(p){ cats[p.cat]=(cats[p.cat]||0)+1; });
+  var list = Object.keys(cats).sort(function(a,b){return cats[b]-cats[a];});
+  var html = '<span class="chip'+(catFilter==='all'?' on':'')+'" data-c="all">'+t('all')+' ('+D.products.length+')</span>';
+  list.forEach(function(c){ html += '<span class="chip'+(catFilter===c?' on':'')+'" data-c="'+esc(c)+'">'+esc(catN(c))+' ('+cats[c]+')</span>'; });
+  document.getElementById('chips').innerHTML = html;
+  document.querySelectorAll('.chip').forEach(function(el){
+    el.onclick = function(){ catFilter = el.getAttribute('data-c'); renderChips(); renderProducts(); };
+  });
+}
+
+function renderProducts(){
+  var list = D.products.filter(function(p){ return catFilter==='all'||p.cat===catFilter; });
+  var html = '<table><thead><tr><th>'+t('sku_plat')+'</th><th>'+t('sku_cat')+'</th><th>'+t('sku_title')+'</th>'+
+    '<th class="num">'+t('sku_price')+'</th><th class="num">'+t('sku_w')+'</th><th class="num">'+t('sku_lm')+'</th>'+
+    '<th class="num">'+t('sku_cct')+'</th><th>'+t('sku_ip')+'</th><th>'+t('sku_sig')+'</th><th>'+t('sku_tag')+'</th></tr></thead><tbody>';
+  list.forEach(function(p){
+    var price = (p.price!==null&&p.price!==undefined) ? (esc(p.cur)+' '+num(p.price,2)) : t('na');
+    if (p.basis && p.basis!=='零售价' && price!==t('na')) price += ' <span style="color:#8d9cab;font-size:10.5px">('+esc(basisN(p.basis))+')</span>';
+    var title = esc(p.title);
+    var link = p.url ? '<a href="'+esc(p.url)+'" target="_blank" rel="noopener" style="color:#cfd8e2">'+title+'</a>' : title;
+    html += '<tr><td><span class="tag">'+esc(p.plat)+(p.market?' · '+esc(p.market):'')+'</span></td>'+
+      '<td style="min-width:108px">'+esc(catN(p.cat))+'</td>'+
+      '<td style="max-width:420px">'+link+(p.brand?'<div style="color:#8d9cab;font-size:10.5px">'+esc(p.brand)+'</div>':'')+'</td>'+
+      '<td class="num" style="white-space:nowrap">'+price+'</td>'+
+      '<td class="num">'+num(p.w)+'</td><td class="num">'+num(p.lm)+'</td><td class="num">'+esc(p.cct||t('na'))+'</td>'+
+      '<td>'+esc(p.ip||t('na'))+'</td>'+
+      '<td style="max-width:260px;color:#b9c6d2">'+esc(p.sig||t('na'))+'</td>'+
+      '<td><span class="tag '+tagCls(p.tag)+'">'+esc(tagN(p.tag))+'</span></td></tr>';
+  });
+  html += '</tbody></table>';
+  document.getElementById('prodBox').innerHTML = html;
+}
+
+function renderTrends(){
+  var html = D.trends.map(function(x){
+    return '<div class="tcard">'+
+      '<div class="t"><span class="tag '+(x.cat==='全品类'?'hot':'')+'" style="margin-right:8px">'+esc(x.cat==='全品类'?t('all_cat'):(x.cat==='专业照明'?t('pro_cat'):catN(x.cat)))+'</span>'+esc(x.topic)+'</div>'+
+      '<div class="s">'+esc(x.signal)+'</div>'+
+      (x.data?'<div class="kv">'+esc(x.data)+'</div>':'')+
+      (x.action?'<div class="act">→ '+esc(x.action)+'</div>':'')+
+      '<div class="foot"><span>'+esc(x.ts)+'</span>'+
+      (x.src?'<a href="'+esc(x.src)+'" target="_blank" rel="noopener" style="color:#f0a63c">source</a>':'')+'</div>'+
+      '</div>';
+  }).join('');
+  document.getElementById('trendBox').innerHTML = html;
+}
+
+function paint(){
+  applyI18n(); renderKpis(); renderPlats(); renderBands(); renderCats(); renderAvg(); renderCum();
+  renderMatrix(); renderChips(); renderProducts(); renderTrends();
+}
+document.getElementById('lang').onchange = function(e){ LANG = e.target.value; localStorage.setItem('karylite_lang', LANG); paint(); };
+['liveTop','liveBtn'].forEach(function(id){ document.getElementById(id).href = D.meta.base; });
+paint();
+</script>
+</body>
+</html>

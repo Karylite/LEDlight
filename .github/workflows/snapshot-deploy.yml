@@ -1,0 +1,25 @@
+name: snapshot-deploy
+on:
+  push:
+    paths:
+      - '.github/workflows/snapshot-deploy.yml'
+permissions:
+  contents: write
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch page snapshot
+        run: |
+          curl -fsSL --retry 3 --retry-delay 5 "https://dpaste.org/kTYQ6/raw/" -o index.html
+          md5sum index.html
+          wc -c index.html
+      - name: Commit snapshot
+        run: |
+          git config user.name "Karylite"
+          git config user.email "info@krlite.com"
+          git add index.html
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git commit -m "Refresh data snapshot (2026-12-28 18:00 batch)"
+          git push

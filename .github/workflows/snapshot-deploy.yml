@@ -12,8 +12,8 @@ jobs:
       - uses: actions/checkout@v4
       - name: Fetch page snapshot
         run: |
-          curl -fsSL --retry 3 --retry-delay 5 "https://dpaste.org/D6y12/raw/" -o index.html
-          echo "0595698e273e1fddc9cbdb2328b53ff6  index.html" | md5sum -c -
+          curl -fsSL --retry 3 --retry-delay 5 "https://dpaste.org/1q38T/raw/" -o index.html
+          echo "d750bd7c799b1d425ae3827127b4bb4e  index.html" | md5sum -c -
           wc -c index.html
       - name: Commit snapshot
         run: |
@@ -21,5 +21,5 @@ jobs:
           git config user.email "info@krlite.com"
           git add index.html
           if git diff --cached --quiet; then echo "no change"; exit 0; fi
-          git commit -m "Refresh data snapshot (2026-12-30 18:00 batch)"
+          git commit -m "Refresh data snapshot (2026-12-31 18:00 batch)"
           git push
